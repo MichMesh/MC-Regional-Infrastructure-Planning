@@ -369,6 +369,8 @@ Michigan neighbors. Southeast Michigan operators may prefer a name other than
 `mi-east`; this part keeps RFC-001's name and does not propose a change.
 
 Local regions: RFC-001's example `det`. The MeshMapper zone `det` exists.
+Proposed: `arb` (Ann Arbor), with Washtenaw County as its reference
+county. It is a peer of `det`, not a part of it.
 
 ### `mi-north`
 
@@ -569,6 +571,10 @@ hops, so `flood.max.unscoped 3` matters most there.
   validation of real RF coverage or local consent.
 - Which default scope Kalamazoo companions use, and whether Kalamazoo wants
   cross-region discovery with Grand Rapids.
+- Review and adoption, if desired, of the proposed `arb` (Ann Arbor) local
+  region by Washtenaw-area repeater operators, and whether nearby areas in
+  Livingston, Lenawee, Monroe, or western Wayne County are better served by
+  `arb` or `det`.
 - Coordination with Chicago-area and other neighboring communities on
   `midwest`, so it is a channel choice there as well and not a default.
 

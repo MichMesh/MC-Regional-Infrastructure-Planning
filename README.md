@@ -22,7 +22,8 @@ midwest
 │   │   ├── thumb
 │   │   └── midstate
 │   ├── mi-east
-│   │   └── det (example)
+│   │   ├── det (example)
+│   │   └── arb (proposed)
 │   ├── mi-north
 │   │   ├── gdw (proposed)
 │   │   ├── cad (proposed)

@@ -43,7 +43,8 @@ midwest
 │   │   ├── thumb
 │   │   └── midstate
 │   ├── mi-east
-│   │   └── det (example)
+│   │   ├── det (example)
+│   │   └── arb (proposed)
 │   ├── mi-north
 │   │   ├── gdw (proposed)
 │   │   ├── cad (proposed)
@@ -68,6 +69,8 @@ adoptions or hard geographic boundaries. See RFC-001 Addendum A for
 the corresponding county reference and precedence rules.
 
 The `azo` branch is adopted by participating Kalamazoo-area repeater operators rather than listed only as an example.
+
+The `arb` branch is a proposed local region for the Ann Arbor / Washtenaw County area, a peer of `det` beneath `mi-east` rather than a part of it.
 
 ## How repeater tags and channel scopes work
 
@@ -147,6 +150,12 @@ The region is intended for traffic useful within the greater Grand Rapids area t
 The `azo` region is the local coordination domain for the Kalamazoo area. Participating Kalamazoo repeaters carry the full ancestry `midwest`, `mi`, `mi-west`, and `azo`, with each region configured separately.
 
 Like the other local regions in this RFC, `azo` has intentionally flexible edges. Its practical scope should follow useful local RF coverage and community relationships rather than a fixed municipal or county boundary.
+
+### `arb` (proposed)
+
+The `arb` region is the proposed local coordination domain for the Ann Arbor area, centered on Washtenaw County and including Ypsilanti, Saline, Chelsea, Dexter, and nearby communities. It sits beneath `mi-east` alongside `det`, not within it: Ann Arbor and Detroit are separate local meshes, and everyday Ann Arbor traffic does not need to reach Detroit-area repeaters. Traffic useful to both should use `mi-east`.
+
+A repeater serving the Ann Arbor area would carry `midwest`, `mi`, `mi-east`, and `arb`, with each region configured separately. Like the other local regions, `arb` has flexible edges that follow useful RF coverage and community relationships rather than the county line. The tag follows the airport-code convention of `grr`, `azo`, and `det`.
 
 ### Northern Michigan Mesh local references (proposed)
 
